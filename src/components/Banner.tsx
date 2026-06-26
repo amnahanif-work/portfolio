@@ -8,7 +8,7 @@ import {
   useState,
 } from "react";
 
-const STAR_COLORS = ["#AC75FF", "#FF67D5", "#FF9F74", "#F9F871"];
+const STAR_COLORS = ["#2D1B2E", "#7A5C7A", "#C9A0DC", "#D4A5A5"];
 const FALL_ANIMATIONS = ["fall-1", "fall-2", "fall-3"];
 const SHINE_ANIMATIONS = ["shine-1", "shine-2"];
 const STAR_SIZE = 26;
@@ -66,7 +66,7 @@ export default function Banner() {
         width: "1px",
         height: "1px",
         background: "transparent",
-        boxShadow: "0 0 20px 10px rgba(98,70,234,0.2)",
+        boxShadow: "0 0 20px 10px rgba(0,0,0,0.12)",
         pointerEvents: "none",
       });
       bannerRef.current.appendChild(glow);
@@ -104,7 +104,7 @@ export default function Banner() {
       className="relative w-full rounded-t"
       style={{
         minHeight: 200,
-        background: "linear-gradient(to bottom, #C0005A, var(--bg))",
+        background: "linear-gradient(to bottom, var(--primary) 0%, var(--bg) 100%)",
         zIndex: 0,
       }}
       onMouseMove={handleMouseMove}
@@ -117,7 +117,7 @@ export default function Banner() {
               width: "100%",
               height: "100%",
               borderRadius: "50%",
-              backgroundColor: "#fff",
+              backgroundColor: "#333",
               opacity: 0.6,
             }}
           />

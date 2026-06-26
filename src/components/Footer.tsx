@@ -7,7 +7,7 @@ export default function Footer() {
     <footer
       className="mt-12 flex items-center justify-between px-6 py-3 rounded text-sm max-sm:flex-col-reverse max-sm:gap-4 max-sm:py-5"
       style={{
-        background: "rgba(255, 45, 120, 0.07)",
+        background: "var(--bg-elevated)",
         color: "var(--text-muted)",
       }}
     >

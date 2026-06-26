@@ -61,15 +61,19 @@ export default function ProfileHeader() {
         {/* Avatar + name row — negative margin pulls row up so avatar overlaps banner by half */}
         <div
           className="flex items-center gap-4.5 mb-5"
-          style={{ marginTop: "calc(90px / -2)", position: "relative", zIndex: 1 }}
+          style={{
+            marginTop: "calc(90px / -2)",
+            position: "relative",
+            zIndex: 1,
+          }}
         >
           <div
             className="relative w-26 h-26 rounded-full overflow-hidden shrink-0"
             style={{ border: "3px solid var(--bg)" }}
           >
             <Image
-              // src="/images/profile-2.jpg"
-              src="/images/profile.png"
+              src="/images/profile-2.jpg"
+              // src="/images/profile.png"
               alt="Amna Hanif"
               fill
               className="object-cover"
@@ -94,9 +98,10 @@ export default function ProfileHeader() {
           className="text-sm mt-5 leading-relaxed"
           style={{ color: "var(--text-muted)" }}
         >
-       Frontend developer building production web apps with React and Next.js.
-
-Currently pursuing MS in Artificial Intelligence while working full-time.  </p>
+          Frontend developer building production web apps with React and
+          Next.js. Currently pursuing MS in Artificial Intelligence while
+          working full-time.{" "}
+        </p>
 
         {/* Social links */}
         <div className="flex items-center gap-6 mt-5">

@@ -2,13 +2,13 @@
 
 /* ─── Theme: change these to restyle the whole portfolio ─── */
 :root {
-  --primary: #FF2D78;
-  --secondary: #00B4CC;
-  --bg: #FAF8FF;
-  --bg-elevated: #EFE9F8;
-  --text: #0D0D1A;
-  --text-muted: #6060A0;
-  --radius: 4px;
+  --primary: #C9A0DC;
+  --secondary: #2D1B2E;
+  --bg: #FAF8F8;
+  --bg-elevated: #F0E4F0;
+  --text: #2D1B2E;
+  --text-muted: #7A5C7A;
+  --radius: 2px;
 }
 
 @theme inline {
