@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* ─── Theme: change these to restyle the whole portfolio ─── */
 :root {
   --primary: #C9A0DC;

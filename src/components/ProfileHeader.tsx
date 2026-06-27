@@ -104,7 +104,7 @@ export default function ProfileHeader() {
         </p>
 
         {/* Social links */}
-        <div className="flex items-center gap-6 mt-5">
+        <div className="flex items-center flex-wrap gap-6 mt-5">
           {/* <span
             className="inline-flex items-center gap-2 text-sm"
             style={{ color: "var(--text-muted)" }}

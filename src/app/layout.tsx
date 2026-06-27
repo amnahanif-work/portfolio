@@ -3,6 +3,7 @@ import { Poppins } from "next/font/google";
 import "./globals.css";
 import ProfileHeader from "@/components/ProfileHeader";
 import Footer from "@/components/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
 
 const poppins = Poppins({ weight: ["400", "500", "700"], subsets: ["latin"] });
 
@@ -23,7 +24,9 @@ export default function RootLayout({
       <body
         className={poppins.className}
         style={{ background: "var(--bg)", color: "var(--text)" }}
+        suppressHydrationWarning
       >
+        <ScrollToTop />
         {/* Outer wrapper: max 768px centered, full height, flex column */}
         <div className="max-w-3xl mx-auto min-h-screen flex flex-col px-0 py-8 max-sm:py-0">
           <ProfileHeader />
@@ -33,7 +36,7 @@ export default function RootLayout({
             {children}
           </main>
 
-          <div className="max-w-162.5 w-full mx-auto px-4">
+          <div className="max-w-160 w-full mx-auto px-4">
             <Footer />
           </div>
         </div>
